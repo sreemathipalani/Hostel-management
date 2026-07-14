@@ -1,0 +1,99 @@
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 32px 24px;
+  background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  color: white;
+}
+
+.sidebar-top {
+  text-align: center;
+}
+
+.sidebar-top h2 {
+  font-size: 28px;
+  margin-bottom: 6px;
+  letter-spacing: 0.08em;
+}
+
+.sidebar-top p {
+  font-size: 14px;
+  color: rgba(226, 232, 240, 0.78);
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.sidebar-menu a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: none;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.sidebar-menu a svg {
+  font-size: 18px;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu .active {
+  background: rgba(37, 99, 235, 0.22);
+  color: white;
+  transform: translateX(4px);
+}
+
+.sidebar-bottom button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 18px;
+  background: #ef4444;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.25s ease;
+}
+
+.sidebar-bottom button:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 92px;
+  }
+
+  .sidebar-top p,
+  .sidebar-menu span {
+    display: none;
+  }
+
+  .sidebar-menu a {
+    justify-content: center;
+  }
+
+  .sidebar-bottom button {
+    padding: 12px;
+  }
+}
